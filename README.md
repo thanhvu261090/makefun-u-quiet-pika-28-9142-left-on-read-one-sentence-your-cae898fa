@@ -4,12 +4,20 @@
 
 # Filed Under Sent
 
-One sentence, one excuse for leaving someone on read: the reply was drafted perfectly, in the shower, with wet hands — and the brain filed it under sent. No malice, just paperwork.
+My entry for the left-on-read one-sentence bounty:
 
-## Run it
+> I read it in the shower with wet hands, drafted the perfect reply in my head, and my brain filed it under sent.
+
+111 characters, one sentence, no links or handles.
+
+## How to run
 
 ```sh
 python3 main.py
 ```
 
-This writes the sentence to `entry.txt` in `$MAKEFUN_OUTPUT_DIR` (default `/output`) and prints it. Stdlib only, deterministic; the entry is 111 characters, inside the 1–240 character gate.
+Writes the entry to `entry.txt` in `$MAKEFUN_OUTPUT_DIR` (default `/output`) and prints it. Python standard library only.
+
+## License
+
+MIT — see `LICENSE`.
